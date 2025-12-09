@@ -1,0 +1,122 @@
+.footer {
+  background-color: #111;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-containerr {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+/* Sol */
+.footer-left h2 {
+  margin-bottom: 10px;
+  color: #00bcd4;
+}
+
+/* Orta */
+.footer-center ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-center li {
+  margin: 8px 0;
+}
+
+.footer-center a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-center a:hover {
+  color: #00bcd4;
+}
+
+/* Sağ */
+.social-icons a {
+  color: #fff;
+  padding: 30px 20px;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00bcd4;
+}
+/* From Uiverse.io by gagan-gv */ 
+button {
+  height: 4em;
+  width: 15em;
+  border: none;
+  border-radius: 40px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+button span {
+  z-index: 1;
+  display: inline-block;
+  background-color: black;
+  height: 3em;
+  width: 100%;
+  border-radius: 25px;
+  color: #fff;
+  line-height: 55px;
+  font-size: 18px;
+  letter-spacing: 3px;
+  transition: all 0.5s;
+}
+
+button .containerr {
+  z-index: -1;
+  width: 0;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  transform: translateY(-50px);
+  transition: all 0.4s;
+}
+
+button .containerr svg {
+  padding: 0 10px;
+}
+
+button:hover span {
+  width: 0;
+}
+
+button:hover .containerr {
+  z-index: 2;
+  width: 100%;
+}
+.footer-right {
+    padding-right: 20px;
+    h4 {
+        padding-bottom: 20px;
+    }
+}
+
+
+
+
+
+@media (max-width: 768px) {
+  .footer-containerr {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-left,
+  .footer-center,
+  .footer-right {
+    width: 100%;
+  }
+}

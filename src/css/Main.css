@@ -1,0 +1,33 @@
+.container {
+    width: 95%;
+    margin: 10px auto;
+    padding: 10px 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    a {
+        margin: 0px 5px;
+        text-decoration: none;
+        color: black;
+    }
+    p {
+        text-align: center;
+        padding: 2px 0px;
+    }
+}
+.card {
+    width: 100%;
+    border: 2px solid black;
+    margin: 10px 0px;
+    img {
+        width: 200px;
+        height: 150px;
+        padding: 5px 5px;
+        
+    }
+}

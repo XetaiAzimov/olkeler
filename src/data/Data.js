@@ -1,0 +1,1 @@
+export const Base_URL="https://restcountries.com/v3.1/all?fields=name,capital,flags,region,population,languages,borders,maps,unMember,cca3";
